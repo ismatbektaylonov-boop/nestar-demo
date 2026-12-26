@@ -1,13 +1,11 @@
-import type { NextConfig } from "next";
+import type { NextConfig } from 'next'
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  experimental: {
-    agentFeedback: true,
-  },
-  cacheComponents: true,
-  partialPrefetching: true,
-  reactCompiler: true,
-};
+	/* config options here */
+	experimental: {
+		agentFeedback: true,
+	},
+	reactCompiler: true,
+}
 
-export default nextConfig;
+export default nextConfig
