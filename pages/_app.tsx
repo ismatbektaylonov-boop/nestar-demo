@@ -5,6 +5,7 @@ import { useState } from 'react'
 import 'swiper/css/bundle'
 import { light } from '../scss/MaterialTheme'
 import '../scss/app.scss'
+import '../scss/mobile/main.scss'
 import '../scss/pc/main.scss'
 
 export default function App({ Component, pageProps }: AppProps) {
