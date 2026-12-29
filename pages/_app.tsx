@@ -1,3 +1,5 @@
+import client from '@/apollo/client'
+import { ApolloProvider } from '@apollo/client'
 import { CssBaseline } from '@mui/material'
 import { ThemeProvider, createTheme } from '@mui/material/styles'
 import type { AppProps } from 'next/app'
@@ -14,9 +16,11 @@ export default function App({ Component, pageProps }: AppProps) {
 
 	// Socket.io, Redux, Mui ...
 	return (
-		<ThemeProvider theme={theme}>
-			<CssBaseline />
-			<Component {...pageProps} />
-		</ThemeProvider>
+		<ApolloProvider client={client}>
+			<ThemeProvider theme={theme}>
+				<CssBaseline />
+				<Component {...pageProps} />
+			</ThemeProvider>
+		</ApolloProvider>
 	)
 }
